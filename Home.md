@@ -2,7 +2,7 @@
 
 [Формат авторизации](https://github.com/paulrozhkin/hand-control-mqtt/wiki/Gprc-Format)
 
-[Деплой версии](https://github.com/paulrozhkin/hand-control-mqtt/deploy)
+[Деплой версии](https://github.com/paulrozhkin/hand-control-mqtt/wiki/Deploy)
 
 ## Общее
 
